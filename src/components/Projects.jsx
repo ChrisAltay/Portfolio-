@@ -118,7 +118,7 @@ export const Projects = () => {
               <a href="https://github.com/ChrisAltay" target="_blank" rel="noreferrer" className="icon1">
                 <i className="fab fa-github">Code</i>
               </a>
-              <a href="https://keanacm.club/" target="_blank" rel="noreferrer" className="icon">
+              <a href="https://kean-pey77pme4-christopher-altagracia-s-projects.vercel.app/" target="_blank" rel="noreferrer" className="icon">
                 <i className="fas fa-download">Live Demo</i>
               </a>
             </div>

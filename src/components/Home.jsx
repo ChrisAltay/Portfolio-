@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import '../css/Home.css'; 
-import chrisPicture from '../assets/chris3.jpg';
+import chrisPicture from '../assets/chris1.JPG';
 import youtubeIcon from '../assets/youtube2.png'; 
 import githubIcon from '../assets/github.png'; 
 import linkedinIcon from '../assets/linkedin.png'; 
